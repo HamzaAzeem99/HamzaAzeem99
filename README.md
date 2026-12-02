@@ -1,270 +1,255 @@
- <div align="center">
+<div align="center">
 
-# 🟩  H A M Z A   A Z E E M  🟩
+# 🟨 HAMZA AZEEM
 
-### `PIXEL DEVELOPER.exe`
+### `CREATIVE DEVELOPER.exe`
 
-**FULL-STACK WEB DEVELOPER • CREATIVE CODER • 3D & GAME DEVELOPMENT**
+**FULL-STACK WEB DEVELOPER · NEXT.JS · REACT · 3D WEB · GAME DEVELOPMENT**
 
 ```text
- ██╗  ██╗ █████╗ ███╗   ███╗███████╗ █████╗
- ██║  ██║██╔══██╗████╗ ████║╚══███╔╝██╔══██╗
- ███████║███████║██╔████╔██║  ███╔╝ ███████║
- ██╔══██║██╔══██║██║╚██╔╝██║ ███╔╝  ██╔══██║
- ██║  ██║██║  ██║██║ ╚═╝ ██║███████╗██║  ██║
- ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═╝
-
-       [ CODE ] [ CREATE ] [ INNOVATE ]
+██╗  ██╗ █████╗ ███╗   ███╗███████╗ █████╗
+██║  ██║██╔══██╗████╗ ████║╚══███╔╝██╔══██╗
+███████║███████║██╔████╔██║  ███╔╝ ███████║
+██╔══██║██╔══██║██║╚██╔╝██║ ███╔╝  ██╔══██║
+██║  ██║██║  ██║██║ ╚═╝ ██║███████╗██║  ██║
+╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═╝
+          [ BUILD • CREATE • INNOVATE ]
 ```
 
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-ONLINE-00FF99?style=for-the-badge)](https://hamzaazeem.netlify.app)
-[![GitHub](https://img.shields.io/badge/GITHUB-king3799-111111?style=for-the-badge&logo=github)](https://github.com/king3799)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-hamza-885b11386/)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/hamzavibe99)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FFD400?style=for-the-badge&logo=vercel&logoColor=black)](https://hamzaazeem.netlify.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-FFD400?style=for-the-badge&logo=github&logoColor=black)](https://github.com/HamzaAzeem99)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FFD400?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/muhammad-hamza-885b11386/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FFD400?style=for-the-badge&logo=instagram&logoColor=black)](https://instagram.com/hamzavibe99)
 
 </div>
 
 ---
 
-## 🟢 PLAYER PROFILE
+## 🟨 PLAYER PROFILE
 
 ```yaml
 Name: Hamza Azeem
-Username: hamzaazeem99
+GitHub: HamzaAzeem99
 Location: Pakistan
 Role: Creative Developer
-Focus:
+Main Focus:
   - Full-Stack Web Development
-  - Frontend Engineering
-  - Backend Development
+  - Frontend & Backend Engineering
+  - React & Next.js Applications
   - 3D Web Experiences
   - JavaScript Game Development
-  - AI-Powered Applications
-Status: Always Learning & Building
+  - AI-Powered Application Experiments
+Current Status: Learning • Building • Improving
 ```
 
-Hey! I'm Hamza, a developer who loves turning creative ideas into real digital experiences.
+I'm a creative developer who enjoys transforming ideas into useful, interactive digital experiences. I work across frontend and backend development, explore 3D experiences with Three.js, and experiment with game development and AI-powered applications.
 
-I enjoy building modern websites, interactive applications, 3D environments, browser games, and experimenting with AI technologies.
-
-My focus is on learning, creating, solving problems, and continuously improving my development skills.
+I enjoy learning new tools, solving development problems, and building projects that combine technology with creativity.
 
 ---
 
 ## ⚡ TECH ARSENAL
 
-### 🟦 01 — FRONTEND DEVELOPMENT
+### 🟨 FRONTEND DEVELOPMENT
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-FFD400?style=for-the-badge&logo=html5&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-FFD400?style=for-the-badge&logo=css3&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFD400?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-FFD400?style=for-the-badge&logo=typescript&logoColor=black)
+![React](https://img.shields.io/badge/React-FFD400?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-FFD400?style=for-the-badge&logo=nextdotjs&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-FFD400?style=for-the-badge&logo=vite&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-FFD400?style=for-the-badge&logo=bootstrap&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-FFD400?style=for-the-badge&logo=tailwindcss&logoColor=black)
 
-- HTML5 & Semantic HTML
-- CSS3 & Modern Styling
-- JavaScript (ES6+)
-- React.js
-- React Components & Hooks
-- Responsive Web Design
-- Mobile-First Layouts
-- Bootstrap
-- Tailwind CSS
-- DOM Manipulation
-- UI Development
-- API Integration
-- Frontend State Handling
-- Interactive Web Interfaces
+- HTML5, semantic markup and accessible structure
+- CSS3, Flexbox, Grid, animations and responsive layouts
+- JavaScript (ES6+), DOM manipulation and browser APIs
+- TypeScript
+- React.js, components, hooks and props
+- Next.js
+- Vite
+- Bootstrap and Tailwind CSS
+- Responsive and mobile-first UI development
+- Frontend routing and reusable UI components
+- REST API integration and form handling
 
-### 🟩 02 — BACKEND DEVELOPMENT
+### ⬛ BACKEND DEVELOPMENT
 
-![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens)
-![Bcrypt](https://img.shields.io/badge/bcrypt.js-338033?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-FFD400?style=for-the-badge&logo=nodedotjs&logoColor=black)
+![Express.js](https://img.shields.io/badge/Express.js-FFD400?style=for-the-badge&logo=express&logoColor=black)
+![Python](https://img.shields.io/badge/Python-FFD400?style=for-the-badge&logo=python&logoColor=black)
 
 - Node.js
 - Express.js
-- REST API Development
-- HTTP Methods & Status Codes
-- JSON Data Handling
-- API Routing
-- Middleware
-- JWT Authentication
-- Password Hashing with bcrypt.js
-- Frontend–Backend Integration
-- WebSocket Basics
-- Backend Deployment
+- REST API design and development
+- HTTP methods, status codes and JSON
+- Routing and middleware
+- CRUD operations
+- JWT authentication concepts
+- Password hashing with bcrypt.js
+- WebSocket fundamentals
+- Connecting frontend applications with backend services
 
-### 🟨 03 — DATABASES & STORAGE
+### 🟨 DATABASES, CLOUD & BACKEND SERVICES
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-FFD400?style=for-the-badge&logo=mongodb&logoColor=black)
+![Mongoose](https://img.shields.io/badge/Mongoose-FFD400?style=for-the-badge&logo=mongoose&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFD400?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-FFD400?style=for-the-badge&logo=supabase&logoColor=black)
 
 - MongoDB
 - Mongoose
+- Firebase
+- Firebase Authentication and Firestore concepts
 - Supabase
-- Database Integration
-- CRUD Operations
-- Data Storage
-- Schema & Model Concepts
-- Supabase Storage
+- Database design fundamentals
+- Data modelling and schemas
+- CRUD and data management
+- Cloud storage and file handling
+- Realtime data concepts
 
-### 🟪 04 — 3D & GAME DEVELOPMENT
+### 🟨 3D WEB, GAME DEVELOPMENT & INTERACTIVE MEDIA
 
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Roblox](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=flat-square&logo=roblox&logoColor=white)
-![Scratch](https://img.shields.io/badge/Scratch-4D97FF?style=flat-square&logo=scratch&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-FFD400?style=for-the-badge&logo=threedotjs&logoColor=black)
+![WebGL](https://img.shields.io/badge/WebGL-FFD400?style=for-the-badge&logo=webgl&logoColor=black)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-FFD400?style=for-the-badge&logo=roblox&logoColor=black)
+![Scratch](https://img.shields.io/badge/Scratch-FFD400?style=for-the-badge&logo=scratch&logoColor=black)
 
 - Three.js
-- 3D Web Development
-- 3D Scene Creation
-- Camera & Lighting Concepts
-- 3D Objects & Materials
-- JavaScript Game Development
-- Game Mechanics
-- Player Movement & Controls
-- Collision Detection
-- Interactive Environments
-- Pixel-Art Inspired Game Design
-- Roblox Studio
-- Luau Basics
-- Scratch Game Development
+- 3D scenes, objects, materials and lighting
+- Camera controls and scene interaction
+- Web-based 3D experiences
+- JavaScript game development
+- Player movement and input controls
+- Collision detection and game mechanics
+- Interactive environments and level concepts
+- Pixel-art inspired visual design
+- Roblox Studio and Luau fundamentals
+- Scratch game development
 
-### 🟥 05 — AI & MACHINE LEARNING
+### 🟨 AI, MACHINE LEARNING & PYTHON
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Google](https://img.shields.io/badge/Teachable_Machine-4285F4?style=flat-square&logo=google&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FFD400?style=for-the-badge&logo=python&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-FFD400?style=for-the-badge&logo=pytorch&logoColor=black)
+![Teachable Machine](https://img.shields.io/badge/Teachable_Machine-FFD400?style=for-the-badge&logo=google&logoColor=black)
 
-- Python Basics
-- PyTorch Experimentation
-- AI Application Concepts
-- AI Image Generation Experiments
-- Teachable Machine
-- Image Classification Experiments
-- AI Integration Concepts
+- Python fundamentals
+- PyTorch experimentation
+- AI application concepts
+- AI image-generation experiments
+- Google Teachable Machine
+- Image classification experiments
+- Machine learning fundamentals
+- AI integration concepts for web applications
 
-### 🟧 06 — TOOLS & DEVELOPMENT ENVIRONMENT
+### ⬛ TOOLS, WORKFLOW & DEPLOYMENT
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Git](https://img.shields.io/badge/Git-FFD400?style=for-the-badge&logo=git&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-FFD400?style=for-the-badge&logo=github&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-FFD400?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FFD400?style=for-the-badge&logo=postman&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-FFD400?style=for-the-badge&logo=vercel&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-FFD400?style=for-the-badge&logo=netlify&logoColor=black)
+![npm](https://img.shields.io/badge/npm-FFD400?style=for-the-badge&logo=npm&logoColor=black)
 
+- Git and GitHub
+- Branching, commits and repository management
 - Visual Studio Code
-- Git & GitHub
-- Postman
-- Thunder Client
-- npm & Node Package Management
-- Vercel
-- Netlify
-- API Testing
-- Version Control
-- Project Deployment
-- Windows Development Environment
+- Postman and Thunder Client
+- npm and package management
+- Vercel and Netlify deployment
+- API testing and debugging
 - Browser Developer Tools
+- Environment variables and project configuration
+- Windows development environment
 
-### 🎨 07 — DESIGN & PRODUCTIVITY
+### 🎨 DESIGN & PRODUCTIVITY
 
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-FFD400?style=for-the-badge&logo=canva&logoColor=black)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-FFD400?style=for-the-badge&logo=microsoftoffice&logoColor=black)
 
-- Canva
-- Creative Design
-- Visual Content Creation
+- Canva and visual content design
+- UI layout and visual presentation
 - Microsoft Word
 - Microsoft PowerPoint
 - Microsoft Excel
-- Digital Content Design
+- Digital content creation
 
 ---
 
-## 🧠 DEVELOPMENT KNOWLEDGE
+## 🧩 DEVELOPMENT TOOLKIT
 
-| Area | Skills |
+| Category | Technologies & Concepts |
 |---|---|
-| Frontend | Responsive UI, Components, DOM, API Integration |
-| Backend | Express APIs, Middleware, Authentication |
-| Database | CRUD, MongoDB, Supabase |
-| 3D | Three.js, Scenes, Camera, Materials |
-| Game Dev | Movement, Collision, Controls, Mechanics |
-| AI | Python, PyTorch, Teachable Machine |
+| Languages | JavaScript, TypeScript, Python, HTML, CSS |
+| Frontend | React, Next.js, Vite, Bootstrap, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs, WebSockets |
+| Database & Cloud | MongoDB, Mongoose, Firebase, Supabase |
+| 3D & Games | Three.js, WebGL, Roblox Studio, Scratch |
+| AI & ML | Python, PyTorch, Teachable Machine |
+| Testing | Postman, Thunder Client, Browser DevTools |
 | Deployment | Vercel, Netlify |
-| Workflow | Git, GitHub, Postman, VS Code |
+| Workflow | Git, GitHub, npm, VS Code |
+| Design | Canva, Microsoft Office |
 
 ---
 
-## 🎯 CURRENT LEARNING ZONE
+## 🚀 CURRENT LEARNING QUEST
 
 ```text
-[████████████████████] JavaScript
-[████████████████░░░░] React Development
-[██████████████░░░░░░] Node.js & Express
-[████████████░░░░░░░░] MongoDB & Supabase
-[████████████░░░░░░░░] Three.js & 3D
-[██████████░░░░░░░░░░] Game Development
-[████████░░░░░░░░░░░░] Python & AI
+╔══════════════════════════════════════════╗
+║             DEVELOPER QUEST              ║
+╠══════════════════════════════════════════╣
+║  React & Next.js       [ LEARNING ]      ║
+║  Full-Stack Apps       [ BUILDING ]      ║
+║  Node.js & APIs        [ IMPROVING ]     ║
+║  Firebase & Cloud      [ EXPLORING ]     ║
+║  Three.js & 3D         [ EXPERIMENTING ] ║
+║  Game Development      [ CREATING ]      ║
+║  Python & AI           [ EXPLORING ]     ║
+╚══════════════════════════════════════════╝
 ```
 
-*These are visual learning indicators, not measured proficiency scores.*
-
-Currently exploring:
-
-- Advanced React development
-- Full-stack application architecture
-- Advanced JavaScript
-- Three.js and interactive 3D experiences
-- Game development concepts
-- AI-powered applications
-- Better UI/UX and accessibility
-- Clean and maintainable code
+My current focus is to strengthen full-stack development, build better user experiences, explore 3D web technologies, and keep learning modern development tools.
 
 ---
 
-## 🏆 LEARNING & EXPERIENCE
+## 🏅 LEARNING & EXPERIENCE
 
-- Saylani Mass IT Training — MERN Stack learning
-- Saylani Techno Kids — Technology learning
-- DecodeLabs — Internship experience
-- Techno Kids — Assistant teaching experience with Roblox Studio
-- Cisco learning and certification experience
+- **Saylani Mass IT Training** — MERN Stack learning
+- **Saylani Techno Kids** — Technology and creative computing learning
+- **DecodeLabs** — Internship experience
+- **Saylani Techno Kids** — Assistant teaching experience with Roblox Studio
+- **Cisco** — Learning and certification experience
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 📡 FIND ME ONLINE
 
-| Platform | Link |
-|---|---|
-| Portfolio | [hamzaazeem.vercel.app](https://hamzaazeem.vercel.app) |
-| GitHub | [github.com/hamzaazeem99](https://github.com/hamzaazeem99) |
-| LinkedIn | [Connect with me](https://www.linkedin.com/in/muhammad-hamza-885b11386/) |
-| Instagram | [@hamzavibe99](https://instagram.com/hamzavibe99) |
+- 🌐 Portfolio: [hamzaazeem.netlify.app](https://hamzaazeem.netlify.app)
+- 💻 GitHub: [github.com/HamzaAzeem99](https://github.com/HamzaAzeem99)
+- 💼 LinkedIn: [Muhammad Hamza](https://www.linkedin.com/in/muhammad-hamza-885b11386/)
+- 📸 Instagram: [@hamzavibe99](https://instagram.com/hamzavibe99)
 
 ---
 
 <div align="center">
 
 ```text
-╔══════════════════════════════════════╗
-║                                      ║
-║       THANKS FOR VISITING!           ║
-║                                      ║
-║    KEEP BUILDING • KEEP LEARNING     ║
-║                                      ║
-║           GAME OVER?                 ║
-║         INSERT MORE CODE!            ║
-║                                      ║
-╚══════════════════════════════════════╝
+████████████████████████████████████████
+█                                      █
+█       THANKS FOR VISITING!           █
+█                                      █
+█    KEEP BUILDING. KEEP LEARNING.     █
+█                                      █
+█       PRESS START TO CONTINUE        █
+█                                      █
+████████████████████████████████████████
 ```
 
 ### `</ CODE • CREATE • REPEAT >`
 
-⭐ If you like my work, feel free to connect!
+**⭐ Thanks for stopping by my GitHub profile!**
 
 </div>
