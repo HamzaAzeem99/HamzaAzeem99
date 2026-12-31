@@ -9,6 +9,9 @@
 
 </div>
 
+<p align="center"><a href="#profile">👤 Profile</a> · <a href="#tech">⚡ Skills</a> · <a href="#quest">🎯 Quest</a> · <a href="#experience">🏅 Experience</a> · <a href="#contact">📡 Contact</a></p>
+
+<a name="profile"></a>
 <img src="assets/h-profile.svg" width="100%" alt="Player Profile">
 
 ```yaml
@@ -30,9 +33,14 @@ I'm a creative developer who enjoys transforming ideas into useful, interactive 
 
 I enjoy learning new tools, solving development problems, and building projects that combine technology with creativity.
 
+<a name="tech"></a>
 <img src="assets/h-tech.svg" width="100%" alt="Tech Arsenal">
 
-### 🟨 FRONTEND DEVELOPMENT
+**Kisi bhi category par click karke kholein 👇**
+
+<details open>
+<summary><b>🟨 FRONTEND DEVELOPMENT</b></summary>
+<br>
 
 ![HTML5](https://img.shields.io/badge/HTML5-FFD400?style=for-the-badge&logo=html5&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-FFD400?style=for-the-badge&logo=css3&logoColor=black)
@@ -56,7 +64,11 @@ I enjoy learning new tools, solving development problems, and building projects 
 - Frontend routing and reusable UI components
 - REST API integration and form handling
 
-### ⬛ BACKEND DEVELOPMENT
+</details>
+
+<details>
+<summary><b>⬛ BACKEND DEVELOPMENT</b></summary>
+<br>
 
 ![Node.js](https://img.shields.io/badge/Node.js-FFD400?style=for-the-badge&logo=nodedotjs&logoColor=black)
 ![Express.js](https://img.shields.io/badge/Express.js-FFD400?style=for-the-badge&logo=express&logoColor=black)
@@ -73,7 +85,11 @@ I enjoy learning new tools, solving development problems, and building projects 
 - WebSocket fundamentals
 - Connecting frontend applications with backend services
 
-### 🟨 DATABASES, CLOUD & BACKEND SERVICES
+</details>
+
+<details>
+<summary><b>🟨 DATABASES, CLOUD & BACKEND SERVICES</b></summary>
+<br>
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-FFD400?style=for-the-badge&logo=mongodb&logoColor=black)
 ![Mongoose](https://img.shields.io/badge/Mongoose-FFD400?style=for-the-badge&logo=mongoose&logoColor=black)
@@ -91,7 +107,11 @@ I enjoy learning new tools, solving development problems, and building projects 
 - Cloud storage and file handling
 - Realtime data concepts
 
-### 🟨 3D WEB, GAME DEVELOPMENT & INTERACTIVE MEDIA
+</details>
+
+<details>
+<summary><b>🟨 3D WEB, GAME DEVELOPMENT & INTERACTIVE MEDIA</b></summary>
+<br>
 
 ![Three.js](https://img.shields.io/badge/Three.js-FFD400?style=for-the-badge&logo=threedotjs&logoColor=black)
 ![WebGL](https://img.shields.io/badge/WebGL-FFD400?style=for-the-badge&logo=webgl&logoColor=black)
@@ -110,7 +130,11 @@ I enjoy learning new tools, solving development problems, and building projects 
 - Roblox Studio and Luau fundamentals
 - Scratch game development
 
-### 🟨 AI, MACHINE LEARNING & PYTHON
+</details>
+
+<details>
+<summary><b>🟨 AI, MACHINE LEARNING & PYTHON</b></summary>
+<br>
 
 ![Python](https://img.shields.io/badge/Python-FFD400?style=for-the-badge&logo=python&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-FFD400?style=for-the-badge&logo=pytorch&logoColor=black)
@@ -125,7 +149,11 @@ I enjoy learning new tools, solving development problems, and building projects 
 - Machine learning fundamentals
 - AI integration concepts for web applications
 
-### ⬛ TOOLS, WORKFLOW & DEPLOYMENT
+</details>
+
+<details>
+<summary><b>⬛ TOOLS, WORKFLOW & DEPLOYMENT</b></summary>
+<br>
 
 ![Git](https://img.shields.io/badge/Git-FFD400?style=for-the-badge&logo=git&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-FFD400?style=for-the-badge&logo=github&logoColor=black)
@@ -146,7 +174,11 @@ I enjoy learning new tools, solving development problems, and building projects 
 - Environment variables and project configuration
 - Windows development environment
 
-### 🎨 DESIGN & PRODUCTIVITY
+</details>
+
+<details>
+<summary><b>🎨 DESIGN & PRODUCTIVITY</b></summary>
+<br>
 
 ![Canva](https://img.shields.io/badge/Canva-FFD400?style=for-the-badge&logo=canva&logoColor=black)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-FFD400?style=for-the-badge&logo=microsoftoffice&logoColor=black)
@@ -157,6 +189,8 @@ I enjoy learning new tools, solving development problems, and building projects 
 - Microsoft PowerPoint
 - Microsoft Excel
 - Digital content creation
+
+</details>
 
 <img src="assets/h-toolkit.svg" width="100%" alt="Development Toolkit">
 
@@ -173,11 +207,13 @@ I enjoy learning new tools, solving development problems, and building projects 
 | Workflow | Git, GitHub, npm, VS Code |
 | Design | Canva, Microsoft Office |
 
+<a name="quest"></a>
 <img src="assets/h-quest.svg" width="100%" alt="Current Learning Quest">
 <img src="assets/quest.svg" width="100%" alt="React and Next.js: learning. Full-Stack Apps: building. Node.js and APIs: improving. Firebase and Cloud: exploring. Three.js and 3D: experimenting. Game Development: creating. Python and AI: exploring.">
 
 My current focus is to strengthen full-stack development, build better user experiences, explore 3D web technologies, and keep learning modern development tools.
 
+<a name="experience"></a>
 <img src="assets/h-exp.svg" width="100%" alt="Learning and Experience">
 
 - **Saylani Mass IT Training** — MERN Stack learning
@@ -186,6 +222,7 @@ My current focus is to strengthen full-stack development, build better user expe
 - **Saylani Techno Kids** — Assistant teaching experience with Roblox Studio
 - **Cisco** — Learning and certification experience
 
+<a name="contact"></a>
 <img src="assets/h-contact.svg" width="100%" alt="Find Me Online">
 
 - 🌐 Portfolio: [hamzaazeem.netlify.app](https://hamzaazeem.netlify.app)
